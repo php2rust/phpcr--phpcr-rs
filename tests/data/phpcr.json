@@ -1,0 +1,1182 @@
+{
+    "property_type_names": [
+        [
+            -1,
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown type (-1) given."
+            ]
+        ],
+        [
+            0,
+            [
+                "string",
+                "dW5kZWZpbmVk"
+            ]
+        ],
+        [
+            1,
+            [
+                "string",
+                "U3RyaW5n"
+            ]
+        ],
+        [
+            2,
+            [
+                "string",
+                "QmluYXJ5"
+            ]
+        ],
+        [
+            3,
+            [
+                "string",
+                "TG9uZw=="
+            ]
+        ],
+        [
+            4,
+            [
+                "string",
+                "RG91Ymxl"
+            ]
+        ],
+        [
+            5,
+            [
+                "string",
+                "RGF0ZQ=="
+            ]
+        ],
+        [
+            6,
+            [
+                "string",
+                "Qm9vbGVhbg=="
+            ]
+        ],
+        [
+            7,
+            [
+                "string",
+                "TmFtZQ=="
+            ]
+        ],
+        [
+            8,
+            [
+                "string",
+                "UGF0aA=="
+            ]
+        ],
+        [
+            9,
+            [
+                "string",
+                "UmVmZXJlbmNl"
+            ]
+        ],
+        [
+            10,
+            [
+                "string",
+                "V2Vha1JlZmVyZW5jZQ=="
+            ]
+        ],
+        [
+            11,
+            [
+                "string",
+                "VVJJ"
+            ]
+        ],
+        [
+            12,
+            [
+                "string",
+                "RGVjaW1hbA=="
+            ]
+        ],
+        [
+            13,
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown type (13) given."
+            ]
+        ],
+        [
+            14,
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown type (14) given."
+            ]
+        ]
+    ],
+    "property_type_values": [
+        [
+            "undefined",
+            [
+                "int",
+                0
+            ]
+        ],
+        [
+            "STRING",
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            "binary",
+            [
+                "int",
+                2
+            ]
+        ],
+        [
+            "lOnG",
+            [
+                "int",
+                3
+            ]
+        ],
+        [
+            "WeakReference",
+            [
+                "int",
+                10
+            ]
+        ],
+        [
+            "uri",
+            [
+                "int",
+                11
+            ]
+        ],
+        [
+            "URI",
+            [
+                "int",
+                11
+            ]
+        ],
+        [
+            "",
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown type name () given."
+            ]
+        ],
+        [
+            "Text",
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown type name (Text) given."
+            ]
+        ],
+        [
+            "Notexisting",
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown type name (Notexisting) given."
+            ]
+        ]
+    ],
+    "action_names": [
+        [
+            -1,
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown action (-1) given."
+            ]
+        ],
+        [
+            0,
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown action (0) given."
+            ]
+        ],
+        [
+            1,
+            [
+                "string",
+                "Q09QWQ=="
+            ]
+        ],
+        [
+            2,
+            [
+                "string",
+                "VkVSU0lPTg=="
+            ]
+        ],
+        [
+            3,
+            [
+                "string",
+                "SU5JVElBTElaRQ=="
+            ]
+        ],
+        [
+            4,
+            [
+                "string",
+                "Q09NUFVURQ=="
+            ]
+        ],
+        [
+            5,
+            [
+                "string",
+                "SUdOT1JF"
+            ]
+        ],
+        [
+            6,
+            [
+                "string",
+                "QUJPUlQ="
+            ]
+        ],
+        [
+            7,
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown action (7) given."
+            ]
+        ],
+        [
+            8,
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown action (8) given."
+            ]
+        ]
+    ],
+    "action_values": [
+        [
+            "COPY",
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            "copy",
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown name (copy) given."
+            ]
+        ],
+        [
+            "ABORT",
+            [
+                "int",
+                6
+            ]
+        ],
+        [
+            "",
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown name () given."
+            ]
+        ],
+        [
+            "something",
+            [
+                "throws",
+                "InvalidArgumentException",
+                "Unknown name (something) given."
+            ]
+        ]
+    ],
+    "determine_type": [
+        [
+            [
+                "string",
+                ""
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "dGVzdA=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MTIz"
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xNw=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNToxMw=="
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "string",
+                "LTIwMTAtMDMtMTdUMTY6MDU6MTM="
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "string",
+                "KzIwMTAtMDMtMTdUMTY6MDU6MTM="
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNToxM1o="
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNToxMy4xMjNa"
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNToxMy4xMjMrMDI6MDA="
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QyNDowNToxMw=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjo2MDoxMw=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNTo2MA=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0xMy0xN1QxNjowNToxMw=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMi0zMVQxNjowNToxMw=="
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0zMlQxNjowNToxMw=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNToxMyBidXQgdGhpcyBpcyBub3QgZGF0ZQ=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xNyAxNjowNToxMw=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "IDIwMTAtMDMtMTdUMTY6MDU6MTM="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNToxMwo="
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNTox"
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN3QxNjowNToxMw=="
+            ],
+            [
+                "int",
+                1
+            ]
+        ],
+        [
+            [
+                "string",
+                "MjAxMC0wMy0xN1QxNjowNToxM0V1cm9wZS9QYXJpcw=="
+            ],
+            [
+                "int",
+                5
+            ]
+        ],
+        [
+            [
+                "int",
+                0
+            ],
+            [
+                "int",
+                3
+            ]
+        ],
+        [
+            [
+                "int",
+                -5
+            ],
+            [
+                "int",
+                3
+            ]
+        ],
+        [
+            [
+                "float",
+                "3ff8000000000000"
+            ],
+            [
+                "int",
+                4
+            ]
+        ],
+        [
+            [
+                "float",
+                "7ff8000000000000"
+            ],
+            [
+                "int",
+                4
+            ]
+        ],
+        [
+            [
+                "bool",
+                true
+            ],
+            [
+                "int",
+                6
+            ]
+        ],
+        [
+            [
+                "bool",
+                false
+            ],
+            [
+                "int",
+                6
+            ]
+        ],
+        [
+            [
+                "null"
+            ],
+            [
+                "throws",
+                "PHPCR\\ValueFormatException",
+                "Can not determine type of property with value \"NULL\""
+            ]
+        ],
+        [
+            [
+                "array",
+                []
+            ],
+            [
+                "throws",
+                "PHPCR\\ValueFormatException",
+                "Can not determine type of property with value \"array (\n)\""
+            ]
+        ],
+        [
+            [
+                "array",
+                [
+                    [
+                        [
+                            "int",
+                            0
+                        ],
+                        [
+                            "string",
+                            "YQ=="
+                        ]
+                    ]
+                ]
+            ],
+            [
+                "throws",
+                "PHPCR\\ValueFormatException",
+                "Can not determine type of property with value \"array (\n  0 => 'a',\n)\""
+            ]
+        ],
+        [
+            [
+                "array",
+                [
+                    [
+                        [
+                            "string",
+                            "YQ=="
+                        ],
+                        [
+                            "int",
+                            1
+                        ]
+                    ],
+                    [
+                        [
+                            "int",
+                            5
+                        ],
+                        [
+                            "null"
+                        ]
+                    ],
+                    [
+                        [
+                            "string",
+                            "aXQncw=="
+                        ],
+                        [
+                            "array",
+                            [
+                                [
+                                    [
+                                        "int",
+                                        0
+                                    ],
+                                    [
+                                        "bool",
+                                        true
+                                    ]
+                                ],
+                                [
+                                    [
+                                        "int",
+                                        1
+                                    ],
+                                    [
+                                        "float",
+                                        "3ff0000000000000"
+                                    ]
+                                ],
+                                [
+                                    [
+                                        "int",
+                                        2
+                                    ],
+                                    [
+                                        "string",
+                                        "eFx5"
+                                    ]
+                                ]
+                            ]
+                        ]
+                    ],
+                    [
+                        [
+                            "string",
+                            "bg=="
+                        ],
+                        [
+                            "int",
+                            -9223372036854775808
+                        ]
+                    ],
+                    [
+                        [
+                            "string",
+                            "eg=="
+                        ],
+                        [
+                            "string",
+                            "YQBi"
+                        ]
+                    ]
+                ]
+            ],
+            [
+                "throws",
+                "PHPCR\\ValueFormatException",
+                "Can not determine type of property with value \"array (\n  'a' => 1,\n  5 => NULL,\n  'it\\'s' => \n  array (\n    0 => true,\n    1 => 1.0,\n    2 => 'x\\\\y',\n  ),\n  'n' => -9223372036854775807-1,\n  'z' => 'a' . \"\\0\" . 'b',\n)\""
+            ]
+        ],
+        [
+            [
+                "object",
+                "stdClass",
+                []
+            ],
+            [
+                "throws",
+                "PHPCR\\ValueFormatException",
+                "Object values must implement PHPCR\\NodeInterface, PHPCR\\PropertyInterface or be \\DateTime, supplied argument is of class: stdClass"
+            ]
+        ]
+    ],
+    "exceptions": {
+        "PHPCR\\AccessDeniedException": [
+            "PHPCR\\Security\\AccessControlException",
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\ConfigurationException": [
+            "InvalidArgumentException",
+            "LogicException",
+            "Exception"
+        ],
+        "PHPCR\\InvalidItemStateException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\InvalidLifecycleTransitionException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\InvalidSerializedDataException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\ItemExistsException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\ItemNotFoundException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\Lock\\LockException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\LoginException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\MergeException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\NamespaceException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\NoSuchWorkspaceException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\NodeType\\ConstraintViolationException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\NodeType\\InvalidNodeTypeDefinitionException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\NodeType\\NoSuchNodeTypeException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\NodeType\\NodeTypeExistsException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\PathNotFoundException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\Query\\InvalidQueryException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\ReferentialIntegrityException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\RepositoryException": [
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\Security\\AccessControlException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\Transaction\\RollbackException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\UnsupportedRepositoryOperationException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\ValueFormatException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\Version\\ActivityViolationException": [
+            "PHPCR\\Version\\VersionException",
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\Version\\LabelExistsVersionException": [
+            "PHPCR\\Version\\VersionException",
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ],
+        "PHPCR\\Version\\VersionException": [
+            "PHPCR\\RepositoryException",
+            "RuntimeException",
+            "Exception"
+        ]
+    },
+    "constants": {
+        "PHPCR\\ImportUUIDBehaviorInterface": {
+            "IMPORT_UUID_COLLISION_REMOVE_EXISTING": 1,
+            "IMPORT_UUID_COLLISION_REPLACE_EXISTING": 2,
+            "IMPORT_UUID_COLLISION_THROW": 3,
+            "IMPORT_UUID_CREATE_NEW": 0
+        },
+        "PHPCR\\NamespaceRegistryInterface": {
+            "PREFIX_JCR": "jcr",
+            "PREFIX_NT": "nt",
+            "PREFIX_SV": "sv",
+            "PREFIX_MIX": "mix",
+            "PREFIX_XML": "xml",
+            "PREFIX_EMPTY": "",
+            "NAMESPACE_JCR": "http://www.jcp.org/jcr/1.0",
+            "NAMESPACE_NT": "http://www.jcp.org/jcr/nt/1.0",
+            "NAMESPACE_SV": "http://www.jcp.org/jcr/sv/1.0",
+            "NAMESPACE_MIX": "http://www.jcp.org/jcr/mix/1.0",
+            "NAMESPACE_XML": "http://www.w3.org/XML/1998/namespace",
+            "NAMESPACE_EMPTY": ""
+        },
+        "PHPCR\\NodeInterface": {
+            "JCR_CONTENT": "{http://www.jcp.org/jcr/1.0}content",
+            "JCR_PROPERTY_DEFINITION": "{http://www.jcp.org/jcr/1.0}propertyDefinition",
+            "JCR_CHILD_NODE_DEFINITION": "{http://www.jcp.org/jcr/1.0}childNodeDefinition",
+            "JCR_ROOT_VERSION": "{http://www.jcp.org/jcr/1.0}rootVersion",
+            "JCR_VERSION_LABELS": "{http://www.jcp.org/jcr/1.0}versionLabels",
+            "JCR_FROZEN_NODE": "{http://www.jcp.org/jcr/1.0}frozenNode"
+        },
+        "PHPCR\\NodeType\\NodeTypeInterface": {
+            "NT_BASE": "{http://www.jcp.org/jcr/nt/1.0}base",
+            "NT_HIERARCHY_NODE": "{http://www.jcp.org/jcr/nt/1.0}hierarchyNode",
+            "NT_FOLDER": "{http://www.jcp.org/jcr/nt/1.0}folder",
+            "NT_FILE": "{http://www.jcp.org/jcr/nt/1.0}file",
+            "NT_LINKED_FILE": "{http://www.jcp.org/jcr/nt/1.0}linkedFile",
+            "NT_RESOURCE": "{http://www.jcp.org/jcr/nt/1.0}resource",
+            "NT_UNSTRUCTURED": "{http://www.jcp.org/jcr/nt/1.0}unstructured",
+            "NT_ADDRESS": "{http://www.jcp.org/jcr/nt/1.0}address",
+            "MIX_REFERENCEABLE": "{http://www.jcp.org/jcr/mix/1.0}referenceable",
+            "MIX_TITLE": "{http://www.jcp.org/jcr/mix/1.0}title",
+            "MIX_CREATED": "{http://www.jcp.org/jcr/mix/1.0}created",
+            "MIX_LAST_MODIFIED": "{http://www.jcp.org/jcr/mix/1.0}lastModified",
+            "MIX_LANGUAGE": "{http://www.jcp.org/jcr/mix/1.0}language",
+            "MIX_MIMETYPE": "{http://www.jcp.org/jcr/mix/1.0}mimeType",
+            "NT_NODE_TYPE": "{http://www.jcp.org/jcr/nt/1.0}nodeType",
+            "NT_PROPERTY_DEFINITION": "{http://www.jcp.org/jcr/nt/1.0}propertyDefinition",
+            "NT_CHILD_NODE_DEFINITION": "{http://www.jcp.org/jcr/nt/1.0}childNodeDefinition",
+            "MIX_SHAREABLE": "{http://www.jcp.org/jcr/mix/1.0}shareable",
+            "MIX_LOCKABLE": "{http://www.jcp.org/jcr/mix/1.0}lockable",
+            "MIX_LIFECYCLE": "{http://www.jcp.org/jcr/mix/1.0}lifecycle",
+            "MIX_SIMPLE_VERSIONABLE": "{http://www.jcp.org/jcr/mix/1.0}simpleVersionable",
+            "MIX_VERSIONABLE": "{http://www.jcp.org/jcr/mix/1.0}versionable",
+            "NT_VERSION_HISTORY": "{http://www.jcp.org/jcr/nt/1.0}versionHistory",
+            "NT_VERSION": "{http://www.jcp.org/jcr/nt/1.0}version",
+            "NT_FROZEN_NODE": "{http://www.jcp.org/jcr/nt/1.0}frozenNode",
+            "NT_VERSIONED_CHILD": "{http://www.jcp.org/jcr/nt/1.0}versionedChild",
+            "NT_ACTIVITY": "{http://www.jcp.org/jcr/nt/1.0}activity",
+            "NT_CONFIGURATION": "{http://www.jcp.org/jcr/nt/1.0}configuration",
+            "NT_QUERY": "{http://www.jcp.org/jcr/nt/1.0}query"
+        },
+        "PHPCR\\Observation\\EventInterface": {
+            "NODE_ADDED": 1,
+            "NODE_REMOVED": 2,
+            "PROPERTY_ADDED": 4,
+            "PROPERTY_REMOVED": 8,
+            "PROPERTY_CHANGED": 16,
+            "NODE_MOVED": 32,
+            "PERSIST": 64
+        },
+        "PHPCR\\PropertyInterface": {
+            "JCR_PRIMARY_TYPE": "{http://www.jcp.org/jcr/1.0}primaryType",
+            "JCR_MIXIN_TYPES": "{http://www.jcp.org/jcr/1.0}mixinTypes",
+            "JCR_CONTENT": "{http://www.jcp.org/jcr/1.0}content",
+            "JCR_DATA": "{http://www.jcp.org/jcr/1.0}data",
+            "JCR_PROTOCOL": "{http://www.jcp.org/jcr/1.0}protocol",
+            "JCR_HOST": "{http://www.jcp.org/jcr/1.0}host",
+            "JCR_PORT": "{http://www.jcp.org/jcr/1.0}port",
+            "JCR_REPOSITORY": "{http://www.jcp.org/jcr/1.0repository",
+            "JCR_WORKSPACE": "{http://www.jcp.org/jcr/1.0}workspace",
+            "JCR_PATH": "{http://www.jcp.org/jcr/1.0}path",
+            "JCR_ID": "{http://www.jcp.org/jcr/1.0}id",
+            "JCR_UUID": "{http://www.jcp.org/jcr/1.0}uuid",
+            "JCR_TITLE": "{http://www.jcp.org/jcr/1.0}title",
+            "JCR_DESCRIPTION": "{http://www.jcp.org/jcr/1.0}description",
+            "JCR_CREATED": "{http://www.jcp.org/jcr/1.0}created",
+            "JCR_CREATED_BY": "{http://www.jcp.org/jcr/1.0}createdBy",
+            "JCR_LAST_MODIFIED": "{http://www.jcp.org/jcr/1.0}lastModified",
+            "JCR_LAST_MODIFIED_BY": "{http://www.jcp.org/jcr/1.0}lastModifiedBy",
+            "JCR_LANGUAGE": "{http://www.jcp.org/jcr/1.0}language",
+            "JCR_MIMETYPE": "{http://www.jcp.org/jcr/1.0}mimeType",
+            "JCR_ENCODING": "{http://www.jcp.org/jcr/1.0}encoding",
+            "JCR_NODE_TYPE_NAME": "{http://www.jcp.org/jcr/1.0}nodeTypeName",
+            "JCR_SUPERTYPES": "{http://www.jcp.org/jcr/1.0}supertypes",
+            "JCR_IS_ABSTRACT": "{http://www.jcp.org/jcr/1.0}isAbstract",
+            "JCR_IS_MIXIN": "{http://www.jcp.org/jcr/1.0}isMixin",
+            "JCR_HAS_ORDERABLE_CHILD_NODES": "{http://www.jcp.org/jcr/1.0}hasOrderableChildNodes",
+            "JCR_PRIMARY_ITEM_NAME": "{http://www.jcp.org/jcr/1.0}primaryItemName",
+            "JCR_NAME": "{http://www.jcp.org/jcr/1.0}name",
+            "JCR_AUTOCREATED": "{http://www.jcp.org/jcr/1.0}autoCreated",
+            "JCR_MANDATORY": "{http://www.jcp.org/jcr/1.0}mandatory",
+            "JCR_PROTECTED": "{http://www.jcp.org/jcr/1.0}protected",
+            "JCR_ON_PARENT_VERSION": "{http://www.jcp.org/jcr/1.0}onParentVersion",
+            "JCR_REQUIRED_TYPE": "{http://www.jcp.org/jcr/1.0}requiredType",
+            "JCR_VALUE_CONSTRAINTS": "{http://www.jcp.org/jcr/1.0}valueConstraints",
+            "JCR_DEFAULT_VALUES": "{http://www.jcp.org/jcr/1.0}defaultValues",
+            "JCR_MULTIPLE": "{http://www.jcp.org/jcr/1.0}multiple",
+            "JCR_REQUIRED_PRIMARY_TYPES": "{http://www.jcp.org/jcr/1.0}requiredPrimaryTypes",
+            "JCR_DEFAULT_PRIMARY_TYPE": "{http://www.jcp.org/jcr/1.0}defaultPrimaryType",
+            "JCR_SAME_NAME_SIBLINGS": "{http://www.jcp.org/jcr/1.0}sameNameSiblings",
+            "JCR_LOCK_OWNER": "{http://www.jcp.org/jcr/1.0}lockOwner",
+            "JCR_LOCK_IS_DEEP": "{http://www.jcp.org/jcr/1.0}lockIsDeep",
+            "JCR_LIFECYCLE_POLICY": "{http://www.jcp.org/jcr/1.0}lifecyclePolicy",
+            "JCR_CURRENT_LIFECYCLE_STATE": "{http://www.jcp.org/jcr/1.0}currentLifecycleState",
+            "JCR_IS_CHECKED_OUT": "{http://www.jcp.org/jcr/1.0}isCheckedOut",
+            "JCR_FROZEN_PRIMARY_TYPE": "{http://www.jcp.org/jcr/1.0}frozenPrimaryType",
+            "JCR_FROZEN_MIXIN_TYPES": "{http://www.jcp.org/jcr/1.0}frozenMixinTypes",
+            "JCR_FROZEN_UUID": "{http://www.jcp.org/jcr/1.0}frozenUuid",
+            "JCR_VERSION_HISTORY": "{http://www.jcp.org/jcr/1.0}versionHistory",
+            "JCR_BASE_VERSION": "{http://www.jcp.org/jcr/1.0}baseVersion",
+            "JCR_PREDECESSORS": "{http://www.jcp.org/jcr/1.0}predecessors",
+            "JCR_MERGE_FAILED": "{http://www.jcp.org/jcr/1.0}mergeFailed",
+            "JCR_ACTIVITY": "{http://www.jcp.org/jcr/1.0}activity",
+            "JCR_CONFIGURATION": "{http://www.jcp.org/jcr/1.0}configuration",
+            "JCR_VERSIONABLE_UUID": "{http://www.jcp.org/jcr/1.0}versionableUuid",
+            "JCR_COPIED_FROM": "{http://www.jcp.org/jcr/1.0}copiedFrom",
+            "JCR_SUCCESSORS": "{http://www.jcp.org/jcr/1.0}successors",
+            "JCR_CHILD_VERSION_HISTORY": "{http://www.jcp.org/jcr/1.0}childVersionHistory",
+            "JCR_ROOT": "{http://www.jcp.org/jcr/1.0}root",
+            "JCR_STATEMENT": "{http://www.jcp.org/jcr/1.0}statement"
+        },
+        "PHPCR\\PropertyType": {
+            "UNDEFINED": 0,
+            "STRING": 1,
+            "BINARY": 2,
+            "LONG": 3,
+            "DOUBLE": 4,
+            "DATE": 5,
+            "BOOLEAN": 6,
+            "NAME": 7,
+            "PATH": 8,
+            "REFERENCE": 9,
+            "WEAKREFERENCE": 10,
+            "URI": 11,
+            "DECIMAL": 12,
+            "TYPENAME_UNDEFINED": "undefined",
+            "TYPENAME_STRING": "String",
+            "TYPENAME_BINARY": "Binary",
+            "TYPENAME_LONG": "Long",
+            "TYPENAME_DOUBLE": "Double",
+            "TYPENAME_DATE": "Date",
+            "TYPENAME_BOOLEAN": "Boolean",
+            "TYPENAME_NAME": "Name",
+            "TYPENAME_PATH": "Path",
+            "TYPENAME_REFERENCE": "Reference",
+            "TYPENAME_WEAKREFERENCE": "WeakReference",
+            "TYPENAME_URI": "URI",
+            "TYPENAME_DECIMAL": "Decimal"
+        },
+        "PHPCR\\Query\\QOM\\QueryObjectModelConstantsInterface": {
+            "JCR_JOIN_TYPE_INNER": "jcr.join.type.inner",
+            "JCR_JOIN_TYPE_LEFT_OUTER": "jcr.join.type.left.outer",
+            "JCR_JOIN_TYPE_RIGHT_OUTER": "jcr.join.type.right.outer",
+            "JCR_OPERATOR_EQUAL_TO": "jcr.operator.equal.to",
+            "JCR_OPERATOR_NOT_EQUAL_TO": "jcr.operator.not.equal.to",
+            "JCR_OPERATOR_LESS_THAN": "jcr.operator.less.than",
+            "JCR_OPERATOR_LESS_THAN_OR_EQUAL_TO": "jcr.operator.less.than.or.equal.to",
+            "JCR_OPERATOR_GREATER_THAN": "jcr.operator.greater.than",
+            "JCR_OPERATOR_GREATER_THAN_OR_EQUAL_TO": "jcr.operator.greater.than.or.equal.to",
+            "JCR_OPERATOR_LIKE": "jcr.operator.like",
+            "JCR_ORDER_ASCENDING": "jcr.order.ascending",
+            "JCR_ORDER_DESCENDING": "jcr.order.descending"
+        },
+        "PHPCR\\Query\\QueryInterface": {
+            "JCR_JQOM": "JCR-JQOM",
+            "JCR_SQL2": "JCR-SQL2",
+            "XPATH": "xpath",
+            "SQL": "sql"
+        },
+        "PHPCR\\RepositoryInterface": {
+            "SPEC_VERSION_DESC": "jcr.specification.version",
+            "SPEC_NAME_DESC": "jcr.specification.name",
+            "REP_VENDOR_DESC": "jcr.repository.vendor",
+            "REP_VENDOR_URL_DESC": "jcr.repository.vendor.url",
+            "REP_NAME_DESC": "jcr.repository.name",
+            "REP_VERSION_DESC": "jcr.repository.version",
+            "WRITE_SUPPORTED": "write.supported",
+            "IDENTIFIER_STABILITY": "identifier.stability",
+            "IDENTIFIER_STABILITY_METHOD_DURATION": "identifier.stability.method.duration",
+            "IDENTIFIER_STABILITY_SAVE_DURATION": "identifier.stability.save.duration",
+            "IDENTIFIER_STABILITY_SESSION_DURATION": "identifier.stability.session.duration",
+            "IDENTIFIER_STABILITY_INDEFINITE_DURATION": "identifier.stability.indefinite.duration",
+            "OPTION_XML_EXPORT_SUPPORTED": "option.xml.export.supported",
+            "OPTION_XML_IMPORT_SUPPORTED": "option.xml.import.supported",
+            "OPTION_UNFILED_CONTENT_SUPPORTED": "option.unfiled.content.supported",
+            "OPTION_VERSIONING_SUPPORTED": "option.versioning.supported",
+            "OPTION_SIMPLE_VERSIONING_SUPPORTED": "option.simple.versioning.supported",
+            "OPTION_ACTIVITIES_SUPPORTED": "option.activities.supported",
+            "OPTION_BASELINES_SUPPORTED": "option.baselines.supported",
+            "OPTION_ACCESS_CONTROL_SUPPORTED": "option.access.control.supported",
+            "OPTION_LOCKING_SUPPORTED": "option.locking.supported",
+            "OPTION_OBSERVATION_SUPPORTED": "option.observation.supported",
+            "OPTION_JOURNALED_OBSERVATION_SUPPORTED": "option.journaled.observation.supported",
+            "OPTION_RETENTION_SUPPORTED": "option.retention.supported",
+            "OPTION_LIFECYCLE_SUPPORTED": "option.lifecycle.supported",
+            "OPTION_TRANSACTIONS_SUPPORTED": "option.transactions.supported",
+            "OPTION_WORKSPACE_MANAGEMENT_SUPPORTED": "option.workspace.management.supported",
+            "OPTION_UPDATE_PRIMARY_NODETYPE_SUPPORTED": "option.update.primary.nodetype.supported",
+            "OPTION_UPDATE_MIXIN_NODETYPES_SUPPORTED": "option.update.mixin.nodetypes.supported",
+            "OPTION_SHAREABLE_NODES_SUPPORTED": "option.shareable.nodes.supported",
+            "OPTION_NODE_TYPE_MANAGEMENT_SUPPORTED": "option.node.type.management.supported",
+            "OPTION_NODE_AND_PROPERTY_WITH_SAME_NAME_SUPPORTED": "option.node.and.property.with.same.name.supported",
+            "NODE_TYPE_MANAGEMENT_INHERITANCE": "node.type.management.inheritance",
+            "NODE_TYPE_MANAGEMENT_INHERITANCE_MINIMAL": "node.type.management.inheritance.minimal",
+            "NODE_TYPE_MANAGEMENT_INHERITANCE_SINGLE": "node.type.management.inheritance.single",
+            "NODE_TYPE_MANAGEMENT_INHERITANCE_MULTIPLE": "node.type.management.inheritance.multiple",
+            "NODE_TYPE_MANAGEMENT_OVERRIDES_SUPPORTED": "node.type.management.overrides.supported",
+            "NODE_TYPE_MANAGEMENT_PRIMARY_ITEM_NAME_SUPPORTED": "node.type.management.primary.item.name.supported",
+            "NODE_TYPE_MANAGEMENT_ORDERABLE_CHILD_NODES_SUPPORTED": "node.type.management.orderable.child.nodes.supported",
+            "NODE_TYPE_MANAGEMENT_RESIDUAL_DEFINITIONS_SUPPORTED": "node.type.management.residual.definitions.supported",
+            "NODE_TYPE_MANAGEMENT_AUTOCREATED_DEFINITIONS_SUPPORTED": "node.type.management.autocreated.definitions.supported",
+            "NODE_TYPE_MANAGEMENT_SAME_NAME_SIBLINGS_SUPPORTED": "node.type.management.same.name.siblings.supported",
+            "NODE_TYPE_MANAGEMENT_PROPERTY_TYPES": "node.type.management.property.types",
+            "NODE_TYPE_MANAGEMENT_MULTIVALUED_PROPERTIES_SUPPORTED": "node.type.management.multivalued.properties.supported",
+            "NODE_TYPE_MANAGEMENT_MULTIPLE_BINARY_PROPERTIES_SUPPORTED": "node.type.management.multiple.binary.properties.supported",
+            "NODE_TYPE_MANAGEMENT_VALUE_CONSTRAINTS_SUPPORTED": "node.type.management.value.constraints.supported",
+            "NODE_TYPE_MANAGEMENT_UPDATE_IN_USE_SUPPORTED": "node.type.management.update.in.use.supported",
+            "QUERY_LANGUAGES": "query.languages",
+            "QUERY_STORED_QUERIES_SUPPORTED": "query.stored.queries.supported",
+            "QUERY_FULL_TEXT_SEARCH_SUPPORTED": "query.full.text.search.supported",
+            "QUERY_JOINS": "query.joins",
+            "QUERY_JOINS_NONE": "query.joins.none",
+            "QUERY_JOINS_INNER": "query.joins.inner",
+            "QUERY_JOINS_INNER_OUTER": "query.joins.inner.outer",
+            "QUERY_CANCEL_SUPPORTED": "query.cancel.supported"
+        },
+        "PHPCR\\Security\\PrivilegeInterface": {
+            "JCR_READ": "{http://www.jcp.org/jcr/1.0}read",
+            "JCR_MODIFY_PROPERTIES": "{http://www.jcp.org/jcr/1.0}modifyProperties",
+            "JCR_ADD_CHILD_NODES": "{http://www.jcp.org/jcr/1.0}addChildNodes",
+            "JCR_REMOVE_NODE": "{http://www.jcp.org/jcr/1.0}removeNode",
+            "JCR_REMOVE_CHILD_NODES": "{http://www.jcp.org/jcr/1.0}removeChildNodes",
+            "JCR_WRITE": "{http://www.jcp.org/jcr/1.0}write",
+            "JCR_READ_ACCESS_CONTROL": "{http://www.jcp.org/jcr/1.0}readAccessControl",
+            "JCR_MODIFY_ACCESS_CONTROL": "{http://www.jcp.org/jcr/1.0}modifyAccessControl",
+            "JCR_LOCK_MANAGEMENT": "{http://www.jcp.org/jcr/1.0}lockManagement",
+            "JCR_VERSION_MANAGEMENT": "{http://www.jcp.org/jcr/1.0}versionManagement",
+            "JCR_NODE_TYPE_MANAGEMENT": "{http://www.jcp.org/jcr/1.0}nodeTypeManagement",
+            "JCR_RETENTION_MANAGEMENT": "{http://www.jcp.org/jcr/1.0}retentionManagement",
+            "JCR_LIFECYCLE_MANAGEMENT": "{http://www.jcp.org/jcr/1.0}lifecycleManagement",
+            "JCR_WORKSPACE_MANAGEMENT": "{http://www.jcp.org/jcr/1.0}workspaceManagement",
+            "JCR_NODE_TYPE_DEFINITION_MANAGEMENT": "{http://www.jcp.org/jcr/1.0}nodeTypeDefinitionManagement",
+            "JCR_NAMESPACE_MANAGEMENT": "{http://www.jcp.org/jcr/1.0}namespaceManagement",
+            "JCR_ALL": "{http://www.jcp.org/jcr/1.0}all"
+        },
+        "PHPCR\\SessionInterface": {
+            "ACTION_ADD_NODE": "add_node",
+            "ACTION_READ": "read",
+            "ACTION_REMOVE": "remove",
+            "ACTION_SET_PROPERTY": "set_property"
+        },
+        "PHPCR\\Version\\OnParentVersionAction": {
+            "COPY": 1,
+            "VERSION": 2,
+            "INITIALIZE": 3,
+            "COMPUTE": 4,
+            "IGNORE": 5,
+            "ABORT": 6,
+            "ACTIONNAME_COPY": "COPY",
+            "ACTIONNAME_VERSION": "VERSION",
+            "ACTIONNAME_INITIALIZE": "INITIALIZE",
+            "ACTIONNAME_COMPUTE": "COMPUTE",
+            "ACTIONNAME_IGNORE": "IGNORE",
+            "ACTIONNAME_ABORT": "ABORT"
+        },
+        "PHPCR\\WorkspaceInterface": {
+            "NAME_WORKSPACE_ROOT": "",
+            "PATH_WORKSPACE_ROOT": "/",
+            "NAME_SYSTEM_NODE": "{http://www.jcp.org/jcr/1.0}system",
+            "PATH_SYSTEM_NODE": "/{http://www.jcp.org/jcr/1.0}system",
+            "NAME_NODE_TYPES_NODE": "{http://www.jcp.org/jcr/1.0}nodeTypes",
+            "PATH_NODE_TYPES_NODE": "/{http://www.jcp.org/jcr/1.0}system/{http://www.jcp.org/jcr/1.0}nodeTypes",
+            "NAME_VERSION_STORAGE_NODE": "{http://www.jcp.org/jcr/1.0}versionStorage",
+            "PATH_VERSION_STORAGE_NODE": "/{http://www.jcp.org/jcr/1.0}system/{http://www.jcp.org/jcr/1.0}versionStorage",
+            "NAME_ACTIVITIES_NODE": "{http://www.jcp.org/jcr/1.0}activities",
+            "PATH_ACTIVITIES_NODE": "/{http://www.jcp.org/jcr/1.0}system/{http://www.jcp.org/jcr/1.0}activities",
+            "NAME_CONFIGURATIONS_NODE": "{http://www.jcp.org/jcr/1.0}configurations",
+            "PATH_CONFIGURATIONS_NODE": "/{http://www.jcp.org/jcr/1.0}system/{http://www.jcp.org/jcr/1.0}configurations",
+            "NAME_UNFILED_NODE": "{http://www.jcp.org/jcr/1.0}unfiled",
+            "PATH_UNFILED_NODE": "/{http://www.jcp.org/jcr/1.0}system/{http://www.jcp.org/jcr/1.0}unfiled",
+            "NAME_JCR_XMLTEXT": "{http://www.jcp.org/jcr/1.0}xmltext",
+            "NAME_JCR_XMLCHARACTERS": "{http://www.jcp.org/jcr/1.0}xmlcharacters",
+            "RELPATH_JCR_XMLCHARACTERS": "{http://www.jcp.org/jcr/1.0}xmltext/{http://www.jcp.org/jcr/1.0}xmlcharacters"
+        }
+    }
+}
