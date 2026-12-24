@@ -2,8 +2,7 @@
 //!
 //! Upstream: phpcr/phpcr src/PHPCR/PropertyType.php
 
-use php_value::date_create::date_create;
-use php_value::datetime::TimeZone;
+use php_date::DateTimeImmutable as PhpDate;
 use php_value::stream::is_resource;
 use php_value::{PhpObject, Thrown, Value};
 
@@ -165,9 +164,10 @@ impl PropertyType {
     /// # Errors
     ///
     /// - `ValueFormatException`: if the type cannot be determined
+    /// - class `Unsupported`: for a date text that `php_date` does not support
     pub fn determine_type(value: &Value, weak: bool) -> Result<i64, Thrown> {
         match value {
-            Value::String(text) => Ok(if is_date(text.as_bytes()) {
+            Value::String(text) => Ok(if is_date(text.as_bytes())? {
                 Self::DATE
             } else {
                 Self::STRING
@@ -216,7 +216,11 @@ fn is_date_time(object: &dyn PhpObject) -> bool {
 
 /// Whether `text` is a JCR formatted date (`sYYYY-MM-DDThh:mm:ss.sssTZD`)
 /// that `new \DateTime($text)` reads.
-fn is_date(text: &[u8]) -> bool {
+///
+/// # Errors
+///
+/// Class `Unsupported`: `php_date` does not know whether PHP reads the text.
+fn is_date(text: &[u8]) -> Result<bool, Thrown> {
     // The sign of the year and white space at the end do not
     // change whether PHP can read the date.
     let unsigned = text
@@ -225,25 +229,29 @@ fn is_date(text: &[u8]) -> bool {
         .unwrap_or(text)
         .trim_ascii_end();
     if !starts_as_jcr_date(unsigned) {
-        return false;
+        return Ok(false);
     }
-    let (local, zone) = split_zone_name(unsigned);
-    matches!(date_create(local, zone), Ok(Ok(_)))
-}
-
-/// The text without the time zone name at its end (`Europe/Paris`), and
-/// the zone; or the whole text.
-fn split_zone_name(text: &[u8]) -> (&[u8], Option<TimeZone>) {
-    let digits = b"0123456789:.-T";
-    let end = text
-        .iter()
-        .position(|byte| !digits.contains(byte))
-        .unwrap_or(text.len());
-    let (local, rest) = text.split_at(end);
-    str::from_utf8(rest.trim_ascii_start())
-        .ok()
-        .and_then(TimeZone::identifier)
-        .map_or((text, None), |zone| (local, Some(zone)))
+    // PHP reads the month `00` and the day `00`, but no month after 12 and
+    // no day after 31.
+    if &unsigned[5..7] > b"12" || &unsigned[8..10] > b"31" {
+        return Ok(false);
+    }
+    let Ok(text) = str::from_utf8(unsigned) else {
+        return Ok(false);
+    };
+    // The only characters outside ASCII that PHP reads in a date are these
+    // two spaces.
+    let text = text.replace(['\u{a0}', '\u{202f}'], " ");
+    if !text.is_ascii() {
+        return Ok(false);
+    }
+    match PhpDate::new(&text, None) {
+        Ok(_) => Ok(true),
+        Err(error) if error.class() == "Unsupported" => {
+            Err(Thrown::new("Unsupported", error.to_string(), 0))
+        }
+        Err(_) => Ok(false),
+    }
 }
 
 /// `/^(\d{4})-(\d{2})-(\d{2})T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9])/`,

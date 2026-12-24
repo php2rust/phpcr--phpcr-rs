@@ -63,7 +63,7 @@ What PHP does with a type test or a union is a Rust type:
 
 Not reproduced, and so not claimed:
 
-- `determineType()` reads the dates that `php_value`'s `date_create()`
-  reads: the JCR form, with an offset or a time zone name. A text that
-  starts as a JCR date and goes on with words that only PHP's date parser
-  knows (`2010-03-17T16:05:13 +1 day`) is a string here and a date in PHP.
+- `determineType()` reads the dates that `php_date` reads. A text that
+  starts as a JCR date and goes on with date words that `php_date` does not
+  support (`2010-03-17T16:05:13 last monday`) is an exception of the class
+  `Unsupported`; in PHP it is a date.
