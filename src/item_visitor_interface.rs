@@ -2,7 +2,6 @@
 //!
 //! Upstream: phpcr/phpcr src/PHPCR/ItemVisitorInterface.php
 
-use std::any::Any;
 use std::fmt;
 
 use php_value::Thrown;
@@ -19,7 +18,9 @@ use crate::item::Item;
 /// for different purposes. It is, for example, possible for the visit(Node)
 /// method to call accept on the children of the passed node and thus recurse
 /// through the tree performing some operation on each Item.
-pub trait ItemVisitorInterface: Any + fmt::Debug + Send + Sync {
+///
+/// A visitor can borrow what it writes to: it lives as long as the visit.
+pub trait ItemVisitorInterface: fmt::Debug {
     /// This method is called when the `ItemVisitor` is passed to the accept
     /// method of a Node or Property.
     ///
@@ -33,5 +34,5 @@ pub trait ItemVisitorInterface: Any + fmt::Debug + Send + Sync {
     /// # Errors
     ///
     /// - `RepositoryException`: if an error occurs
-    fn visit(&self, item: &Item) -> Result<(), Thrown>;
+    fn visit(&mut self, item: &Item) -> Result<(), Thrown>;
 }

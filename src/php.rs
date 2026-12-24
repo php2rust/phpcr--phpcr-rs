@@ -1,5 +1,6 @@
-//! `var_export()`, for the message of
-//! [`PropertyType::determine_type`](crate::PropertyType::determine_type).
+//! `var_export()`, for the messages of
+//! [`PropertyType::determine_type`](crate::PropertyType::determine_type)
+//! and of the packages that use this one.
 //!
 //! Upstream: none
 

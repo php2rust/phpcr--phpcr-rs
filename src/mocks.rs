@@ -164,7 +164,7 @@ mock! {
     pub ItemVisitor {}
 
     impl ItemVisitorInterface for ItemVisitor {
-        fn visit(&self, item: &Item) -> Result<(), Thrown>;
+        fn visit(&mut self, item: &Item) -> Result<(), Thrown>;
     }
 }
 
