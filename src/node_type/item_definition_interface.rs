@@ -1,0 +1,129 @@
+//! `PHPCR\NodeType\ItemDefinitionInterface`.
+//!
+//! Upstream: phpcr/phpcr src/PHPCR/NodeType/ItemDefinitionInterface.php
+
+use std::any::Any;
+use std::fmt;
+use std::sync::Arc;
+
+use php_value::Thrown;
+
+use crate::node_type::NodeTypeInterface;
+
+/// Superclass of `NodeDefinition` and `PropertyDefinition`.
+pub trait ItemDefinitionInterface: Any + fmt::Debug + Send + Sync {
+    /// Gets the node type that contains the declaration of this
+    /// `ItemDefinition`.
+    ///
+    /// In implementations that support node type registration an
+    /// `ItemDefinition` object may be acquired (in the form of a
+    /// `NodeDefinitionTemplate` or `PropertyDefinitionTemplate`) that is not
+    /// attached to a live `NodeType`. In such cases this method returns null.
+    ///
+    /// Returns a `NodeType` object.
+    fn get_declaring_node_type(&self) -> Result<Option<Arc<dyn NodeTypeInterface>>, Thrown>;
+
+    /// Gets the name of the child item.
+    ///
+    /// If `"*"`, this `ItemDefinition` defines a residual set of child items.
+    /// That is, it defines the characteristics of all those child items with
+    /// names apart from the names explicitly used in other child item
+    /// definitions.
+    ///
+    /// In implementations that support node type registration, if this
+    /// `ItemDefinition` object is actually a newly-created empty
+    /// `PropertyDefinitionTemplate` or `NodeDefinitionTemplate`, then this
+    /// method will return null.
+    ///
+    /// Returns a string denoting the name or `"*"`.
+    fn get_name(&self) -> Option<String>;
+
+    /// Reports whether the item is to be automatically created when its
+    /// parent node is created.
+    ///
+    /// If true, then this `ItemDefinition` will necessarily not be a residual
+    /// set definition but will specify an actual item name (in other words
+    /// `getName()` will not return `"*"`).
+    ///
+    /// An autocreated non-protected item must be created immediately when its
+    /// parent node is created in the transient session space. Creation of
+    /// autocreated non-protected items is never delayed until save.
+    ///
+    /// An autocreated protected item should be created immediately when its
+    /// parent node is created in the transient session space. Creation of
+    /// autocreated protected items should not be delayed until save, though
+    /// doing so does not violate JCR compliance.
+    ///
+    /// In implementations that support node type registration, if this
+    /// `ItemDefinition` object is actually a newly-created empty
+    /// `PropertyDefinitionTemplate` or `NodeDefinitionTemplate`, then this
+    /// method will return false.
+    ///
+    /// Returns true, if the item is automatically created when its parent
+    /// node is created, else false.
+    fn is_auto_created(&self) -> bool;
+
+    /// Reports whether the item is mandatory.
+    ///
+    /// A mandatory item is one that, if its parent node exists, must also
+    /// exist. This means that a mandatory single-value property must have a
+    /// value (since there is no such thing a null value). In the case of
+    /// multi-value properties this means that the property must exist, though
+    /// it can have zero or more values.
+    ///
+    /// An attempt to save a node that has a mandatory child item without
+    /// first creating that child item will throw a
+    /// `ConstraintViolationException` on save.
+    ///
+    /// In implementations that support node type registration, if this
+    /// `ItemDefinition` object is actually a newly-created empty
+    /// `PropertyDefinitionTemplate` or `NodeDefinitionTemplate`, then this
+    /// method will return false.
+    ///
+    /// An item definition cannot be both residual and mandatory.
+    ///
+    /// Returns true, if the item is mandatory, else false.
+    fn is_mandatory(&self) -> bool;
+
+    /// Gets the `OnParentVersion` status of the child item.
+    ///
+    /// This governs what occurs (in implementations that support versioning)
+    /// when the parent node of this item is checked-in. One of:
+    ///
+    /// - `OnParentVersionAction::COPY`
+    /// - `OnParentVersionAction::VERSION`
+    /// - `OnParentVersionAction::IGNORE`
+    /// - `OnParentVersionAction::INITIALIZE`
+    /// - `OnParentVersionAction::COMPUTE`
+    /// - `OnParentVersionAction::ABORT`
+    ///
+    /// In implementations that support node type registration, if this
+    /// `ItemDefinition` object is actually a newly-created empty
+    /// `PropertyDefinitionTemplateInterface` or
+    /// `NodeDefinitionTemplateInterface`, then this method will return
+    /// `OnParentVersionAction::COPY`.
+    ///
+    /// Returns an int constant member of `OnParentVersionAction`.
+    fn get_on_parent_version(&self) -> i64;
+
+    /// Reports whether the child item is protected.
+    ///
+    /// In level 2 implementations, a protected item is one that cannot be
+    /// removed (except by removing its parent) or modified through the the
+    /// standard write methods of this API (that is,
+    /// `ItemInterface::remove()`, `NodeInterface::addNode()`,
+    /// `NodeInterface::setProperty()` and `PropertyInterface::setValue()`).
+    ///
+    /// A protected node may be removed or modified (in a level 2
+    /// implementation), however, through some mechanism not defined by this
+    /// specification or as a side-effect of operations other than the
+    /// standard write methods of the API.
+    ///
+    /// In implementations that support node type registration, if this
+    /// `ItemDefinition` object is actually a newly-created empty
+    /// `PropertyDefinitionTemplateInterface` or
+    /// `NodeDefinitionTemplateInterface`, then this method will return false.
+    ///
+    /// Returns true, if the child item is protected, else false.
+    fn is_protected(&self) -> bool;
+}
