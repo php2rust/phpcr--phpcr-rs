@@ -65,4 +65,5 @@ Not reproduced, and so not claimed:
 
 - `determineType()` reads the dates that `php_date` reads. A text that
   starts as a JCR date and goes on with date words that `php_date` does not
-  support is a string here and a date in PHP.
+  support (`2010-03-17T16:05:13 last monday`) is an exception of the class
+  `Unsupported`; in PHP it is a date.

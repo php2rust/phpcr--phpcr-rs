@@ -164,9 +164,10 @@ impl PropertyType {
     /// # Errors
     ///
     /// - `ValueFormatException`: if the type cannot be determined
+    /// - class `Unsupported`: for a date text that `php_date` does not support
     pub fn determine_type(value: &Value, weak: bool) -> Result<i64, Thrown> {
         match value {
-            Value::String(text) => Ok(if is_date(text.as_bytes()) {
+            Value::String(text) => Ok(if is_date(text.as_bytes())? {
                 Self::DATE
             } else {
                 Self::STRING
@@ -214,9 +215,12 @@ fn is_date_time(object: &dyn PhpObject) -> bool {
 }
 
 /// Whether `text` is a JCR formatted date (`sYYYY-MM-DDThh:mm:ss.sssTZD`)
-/// that `new \DateTime($text)` reads. A date text that `php_date` does
-/// not support is a string.
-fn is_date(text: &[u8]) -> bool {
+/// that `new \DateTime($text)` reads.
+///
+/// # Errors
+///
+/// Class `Unsupported`: `php_date` does not know whether PHP reads the text.
+fn is_date(text: &[u8]) -> Result<bool, Thrown> {
     // The sign of the year and white space at the end do not
     // change whether PHP can read the date.
     let unsigned = text
@@ -225,9 +229,29 @@ fn is_date(text: &[u8]) -> bool {
         .unwrap_or(text)
         .trim_ascii_end();
     if !starts_as_jcr_date(unsigned) {
-        return false;
+        return Ok(false);
     }
-    str::from_utf8(unsigned).is_ok_and(|text| PhpDate::new(text, None).is_ok())
+    // PHP reads the month `00` and the day `00`, but no month after 12 and
+    // no day after 31.
+    if &unsigned[5..7] > b"12" || &unsigned[8..10] > b"31" {
+        return Ok(false);
+    }
+    let Ok(text) = str::from_utf8(unsigned) else {
+        return Ok(false);
+    };
+    // The only characters outside ASCII that PHP reads in a date are these
+    // two spaces.
+    let text = text.replace(['\u{a0}', '\u{202f}'], " ");
+    if !text.is_ascii() {
+        return Ok(false);
+    }
+    match PhpDate::new(&text, None) {
+        Ok(_) => Ok(true),
+        Err(error) if error.class() == "Unsupported" => {
+            Err(Thrown::new("Unsupported", error.to_string(), 0))
+        }
+        Err(_) => Ok(false),
+    }
 }
 
 /// `/^(\d{4})-(\d{2})-(\d{2})T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9])/`,
