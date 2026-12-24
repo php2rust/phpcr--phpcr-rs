@@ -14,8 +14,8 @@
 //! MIT licence and the Apache License 2.0.
 //!
 //! ```
-//! use php2rust_phpcr::{ExceptionClass, ItemNotFoundException, PropertyType, RepositoryException};
-//! use php_value::Value;
+//! use php2rs_phpcr_phpcr::{ExceptionClass, ItemNotFoundException, PropertyType, RepositoryException};
+//! use php2rs_compatibility_tools::value::Value;
 //!
 //! let date = PropertyType::determine_type(&Value::from("2010-03-17T16:05:13"), false).unwrap();
 //! assert_eq!(date, PropertyType::DATE);

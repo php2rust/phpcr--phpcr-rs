@@ -3,19 +3,19 @@
 //!
 //! Upstream: none
 
-use php_value::Thrown;
-use php2rust_phpcr::lock::LockException;
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::lock::LockException;
+use php2rs_phpcr_phpcr::node_type::{
     ConstraintViolationException, InvalidNodeTypeDefinitionException, NoSuchNodeTypeException,
     NodeTypeExistsException,
 };
-use php2rust_phpcr::query::InvalidQueryException;
-use php2rust_phpcr::security::AccessControlException;
-use php2rust_phpcr::transaction::RollbackException;
-use php2rust_phpcr::version::{
+use php2rs_phpcr_phpcr::query::InvalidQueryException;
+use php2rs_phpcr_phpcr::security::AccessControlException;
+use php2rs_phpcr_phpcr::transaction::RollbackException;
+use php2rs_phpcr_phpcr::version::{
     ActivityViolationException, LabelExistsVersionException, VersionException,
 };
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::{
     AccessDeniedException, ConfigurationException, ExceptionClass, InvalidItemStateException,
     InvalidLifecycleTransitionException, InvalidSerializedDataException, ItemExistsException,
     ItemNotFoundException, LoginException, MergeException, NamespaceException,

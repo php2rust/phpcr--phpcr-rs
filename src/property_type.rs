@@ -2,9 +2,9 @@
 //!
 //! Upstream: phpcr/phpcr src/PHPCR/PropertyType.php
 
-use php_date::DateTimeImmutable as PhpDate;
-use php_value::stream::is_resource;
-use php_value::{PhpObject, Thrown, Value};
+use php2rs_compatibility_tools::date::DateTimeImmutable as PhpDate;
+use php2rs_compatibility_tools::value::stream::is_resource;
+use php2rs_compatibility_tools::value::{PhpObject, Thrown, Value};
 
 use crate::exception::ExceptionClass;
 use crate::php::var_export;

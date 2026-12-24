@@ -17,8 +17,8 @@
 use std::sync::Arc;
 
 use mockall::mock;
-use php_value::stream::Resource;
-use php_value::{PhpArray, PhpString, Thrown, Value};
+use php2rs_compatibility_tools::value::stream::Resource;
+use php2rs_compatibility_tools::value::{PhpArray, PhpString, Thrown, Value};
 
 use crate::lock::LockManagerInterface;
 use crate::node_type::{

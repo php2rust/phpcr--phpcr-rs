@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpcr/phpcr src/PHPCR/Lock/LockException.php
 
-use php_value::{PhpString, Thrown, Value};
+use php2rs_compatibility_tools::value::{PhpString, Thrown, Value};
 
 use crate::exception::ExceptionClass;
 

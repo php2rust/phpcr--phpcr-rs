@@ -6,13 +6,13 @@
 
 use std::collections::BTreeSet;
 
-use php2rust_phpcr::node_type::node_type_interface;
-use php2rust_phpcr::observation::event_interface;
-use php2rust_phpcr::query::qom::query_object_model_constants_interface;
-use php2rust_phpcr::query::query_interface;
-use php2rust_phpcr::security::privilege_interface;
-use php2rust_phpcr::version::OnParentVersionAction;
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::node_type::node_type_interface;
+use php2rs_phpcr_phpcr::observation::event_interface;
+use php2rs_phpcr_phpcr::query::qom::query_object_model_constants_interface;
+use php2rs_phpcr_phpcr::query::query_interface;
+use php2rs_phpcr_phpcr::security::privilege_interface;
+use php2rs_phpcr_phpcr::version::OnParentVersionAction;
+use php2rs_phpcr_phpcr::{
     PropertyType, import_uuid_behavior_interface, namespace_registry_interface, node_interface,
     property_interface, repository_interface, session_interface, workspace_interface,
 };

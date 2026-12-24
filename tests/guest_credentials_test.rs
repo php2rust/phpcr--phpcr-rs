@@ -5,7 +5,7 @@
 use std::any::Any;
 use std::sync::Arc;
 
-use php2rust_phpcr::{CredentialsInterface, GuestCredentials};
+use php2rs_phpcr_phpcr::{CredentialsInterface, GuestCredentials};
 
 #[test]
 fn testGuestCredentials() {

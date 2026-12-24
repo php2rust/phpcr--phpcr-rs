@@ -6,7 +6,7 @@ use std::any::Any;
 use std::fmt;
 use std::sync::Arc;
 
-use php_value::{PhpArray, Thrown};
+use php2rs_compatibility_tools::value::{PhpArray, Thrown};
 
 use crate::node_type::NodeTypeInterface;
 

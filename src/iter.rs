@@ -5,7 +5,7 @@
 //!
 //! Upstream: none
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 /// `\Iterator<T>`: values without keys.
 pub type Iter<T> = Box<dyn Iterator<Item = Result<T, Thrown>> + Send>;
