@@ -139,10 +139,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "php2rust-date"
+version = "0.1.0"
+source = "git+https://github.com/php2rust/compatibility-tools?branch=main#4dcfa4a5dea6deb735edb331e3dd06ea6981c317"
+dependencies = [
+ "jiff",
+ "php2rust-value",
+]
+
+[[package]]
 name = "php2rust-phpcr"
 version = "0.1.0"
 dependencies = [
  "mockall",
+ "php2rust-date",
  "php2rust-value",
  "serde_json",
 ]

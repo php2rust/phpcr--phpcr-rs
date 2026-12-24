@@ -2,8 +2,7 @@
 //!
 //! Upstream: phpcr/phpcr src/PHPCR/PropertyType.php
 
-use php_value::date_create::date_create;
-use php_value::datetime::TimeZone;
+use php_date::DateTimeImmutable as PhpDate;
 use php_value::stream::is_resource;
 use php_value::{PhpObject, Thrown, Value};
 
@@ -215,7 +214,8 @@ fn is_date_time(object: &dyn PhpObject) -> bool {
 }
 
 /// Whether `text` is a JCR formatted date (`sYYYY-MM-DDThh:mm:ss.sssTZD`)
-/// that `new \DateTime($text)` reads.
+/// that `new \DateTime($text)` reads. A date text that `php_date` does
+/// not support is a string.
 fn is_date(text: &[u8]) -> bool {
     // The sign of the year and white space at the end do not
     // change whether PHP can read the date.
@@ -227,23 +227,7 @@ fn is_date(text: &[u8]) -> bool {
     if !starts_as_jcr_date(unsigned) {
         return false;
     }
-    let (local, zone) = split_zone_name(unsigned);
-    matches!(date_create(local, zone), Ok(Ok(_)))
-}
-
-/// The text without the time zone name at its end (`Europe/Paris`), and
-/// the zone; or the whole text.
-fn split_zone_name(text: &[u8]) -> (&[u8], Option<TimeZone>) {
-    let digits = b"0123456789:.-T";
-    let end = text
-        .iter()
-        .position(|byte| !digits.contains(byte))
-        .unwrap_or(text.len());
-    let (local, rest) = text.split_at(end);
-    str::from_utf8(rest.trim_ascii_start())
-        .ok()
-        .and_then(TimeZone::identifier)
-        .map_or((text, None), |zone| (local, Some(zone)))
+    str::from_utf8(unsigned).is_ok_and(|text| PhpDate::new(text, None).is_ok())
 }
 
 /// `/^(\d{4})-(\d{2})-(\d{2})T([01][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9])/`,
