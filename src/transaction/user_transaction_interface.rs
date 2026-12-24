@@ -5,7 +5,7 @@
 use std::any::Any;
 use std::fmt;
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 /// As there is no transaction standard in PHP this interface provides a
 /// transaction interface similar to the Java Transaction API (JTA).

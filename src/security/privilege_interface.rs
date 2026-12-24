@@ -6,7 +6,7 @@ use std::any::Any;
 use std::fmt;
 use std::sync::Arc;
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 /// A constant representing `jcr:read` (in extended form), the privilege to
 /// retrieve a node and get its properties and their values.

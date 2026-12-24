@@ -2,8 +2,8 @@
 
 #![expect(non_snake_case, reason = "the tests keep the names of upstream")]
 
-use php_value::Value;
-use php2rust_phpcr::{CredentialsInterface, SimpleCredentials};
+use php2rs_compatibility_tools::value::Value;
+use php2rs_phpcr_phpcr::{CredentialsInterface, SimpleCredentials};
 
 fn credentials() -> SimpleCredentials {
     SimpleCredentials::new("user", "password")

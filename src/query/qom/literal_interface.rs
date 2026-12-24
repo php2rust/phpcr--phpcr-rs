@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpcr/phpcr src/PHPCR/Query/QOM/LiteralInterface.php
 
-use php_value::Value;
+use php2rs_compatibility_tools::value::Value;
 
 use crate::query::qom::StaticOperandInterface;
 

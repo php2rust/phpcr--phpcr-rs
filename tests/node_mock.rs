@@ -2,9 +2,9 @@
 
 use std::sync::Arc;
 
-use php_value::Value;
-use php2rust_phpcr::mocks::MockNode;
-use php2rust_phpcr::node_value;
+use php2rs_compatibility_tools::value::Value;
+use php2rs_phpcr_phpcr::mocks::MockNode;
+use php2rs_phpcr_phpcr::node_value;
 
 /// `$this->createMock(NodeMock::class)`.
 pub fn node_mock() -> Value {

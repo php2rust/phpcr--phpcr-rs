@@ -2,11 +2,13 @@
 
 #![expect(non_snake_case, reason = "the tests keep the names of upstream")]
 
-use php_value::datetime::{DateTime, DateTimeImmutable, date_default_timezone_get};
-use php_value::object::GenericObject;
-use php_value::stream::temp_stream;
-use php_value::{PhpArray, Value};
-use php2rust_phpcr::{ExceptionClass, PropertyType, ValueFormatException};
+use php2rs_compatibility_tools::value::datetime::{
+    DateTime, DateTimeImmutable, date_default_timezone_get,
+};
+use php2rs_compatibility_tools::value::object::GenericObject;
+use php2rs_compatibility_tools::value::stream::temp_stream;
+use php2rs_compatibility_tools::value::{PhpArray, Value};
+use php2rs_phpcr_phpcr::{ExceptionClass, PropertyType, ValueFormatException};
 
 use crate::node_mock::node_mock;
 use crate::property_mock::property_mock;

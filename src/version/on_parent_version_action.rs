@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpcr/phpcr src/PHPCR/Version/OnParentVersionAction.php
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 /// The possible actions specified by the `onParentVersion` attribute in a
 /// property definition within a node type definition.

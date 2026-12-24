@@ -1,0 +1,16 @@
+[package]
+name = "php2rust-phpcr"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "The old name of php2rs-phpcr-phpcr; use that crate instead"
+
+[features]
+mocks = ["php2rs-phpcr-phpcr/mocks"]
+
+[dependencies]
+php2rs-phpcr-phpcr = { path = "..", default-features = false }
+
+[lints]
+workspace = true

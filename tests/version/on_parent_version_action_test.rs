@@ -2,7 +2,7 @@
 
 #![expect(non_snake_case, reason = "the tests keep the names of upstream")]
 
-use php2rust_phpcr::version::OnParentVersionAction;
+use php2rs_phpcr_phpcr::version::OnParentVersionAction;
 
 const TYPES: [(&str, i64); 6] = [
     ("COPY", 1),

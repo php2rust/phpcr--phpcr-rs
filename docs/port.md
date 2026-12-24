@@ -8,8 +8,8 @@ with or endorsed by the PHPCR project.
 ```rust
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_phpcr::{Item, NodeInterface, SessionInterface};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::{Item, NodeInterface, SessionInterface};
 
 /// The titles of the child nodes of `/articles`.
 fn titles(session: &dyn SessionInterface) -> Result<Vec<String>, Thrown> {

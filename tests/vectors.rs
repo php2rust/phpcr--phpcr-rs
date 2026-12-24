@@ -3,10 +3,10 @@
 //!
 //! Upstream: none
 
-use php_value::vectors::{Outcome, decode, outcome};
-use php_value::{Thrown, Value};
-use php2rust_phpcr::PropertyType;
-use php2rust_phpcr::version::OnParentVersionAction;
+use php2rs_compatibility_tools::value::vectors::{Outcome, decode, outcome};
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpcr_phpcr::PropertyType;
+use php2rs_phpcr_phpcr::version::OnParentVersionAction;
 use serde_json::Value as Json;
 
 fn answer<T: Into<Value>>(result: Result<T, Thrown>) -> Outcome {

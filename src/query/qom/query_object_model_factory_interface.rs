@@ -6,7 +6,7 @@ use std::any::Any;
 use std::fmt;
 use std::sync::Arc;
 
-use php_value::{Thrown, Value};
+use php2rs_compatibility_tools::value::{Thrown, Value};
 
 use crate::query::qom::{
     AndInterface, BindVariableValueInterface, ChildNodeInterface, ChildNodeJoinConditionInterface,

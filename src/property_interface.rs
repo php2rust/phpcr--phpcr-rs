@@ -4,8 +4,8 @@
 
 use std::sync::Arc;
 
-use php_value::stream::Resource;
-use php_value::{PhpString, Thrown, Value};
+use php2rs_compatibility_tools::value::stream::Resource;
+use php2rs_compatibility_tools::value::{PhpString, Thrown, Value};
 
 use crate::iter::Iter;
 use crate::node_type::PropertyDefinitionInterface;

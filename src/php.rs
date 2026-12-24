@@ -4,8 +4,8 @@
 //!
 //! Upstream: none
 
-use php_value::numeric::var_export_float;
-use php_value::{Key, PhpArray, Value};
+use php2rs_compatibility_tools::value::numeric::var_export_float;
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value};
 
 /// `var_export($value, true)`.
 pub fn var_export(value: &Value) -> Vec<u8> {

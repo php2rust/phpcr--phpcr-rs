@@ -2,9 +2,9 @@
 
 use std::sync::Arc;
 
-use php_value::Value;
-use php2rust_phpcr::mocks::MockProperty;
-use php2rust_phpcr::property_value;
+use php2rs_compatibility_tools::value::Value;
+use php2rs_phpcr_phpcr::mocks::MockProperty;
+use php2rs_phpcr_phpcr::property_value;
 
 /// `$this->createMock(PropertyMock::class)`, whose `getType()` is called
 /// once and gives `property_type`.

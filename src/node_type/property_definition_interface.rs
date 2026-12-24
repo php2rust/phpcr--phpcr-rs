@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpcr/phpcr src/PHPCR/NodeType/PropertyDefinitionInterface.php
 
-use php_value::Value;
+use php2rs_compatibility_tools::value::Value;
 
 use crate::node_type::ItemDefinitionInterface;
 
